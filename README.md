@@ -1,0 +1,2 @@
+# Autonomous-Driving-Assistance-System-Decentralized-Control-for-Automotive-Vehicles-
+Autonomous driving prototype using Python, camera, and ultrasonic sensors. Detects potholes, humps, and obstacles via CNN/YOLO, tracks lanes, recognizes traffic signs, and controls DC motors accordingly. Streams live video to a companion Android app for real-time monitoring. Built to make road-safety tech accessible using affordable hardware.
